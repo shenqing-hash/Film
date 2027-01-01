@@ -36,7 +36,7 @@ Film/
 | [Film Research](skills/film-research/SKILL.md) | Source-based film history, production research, interpretation and evidence tracking |
 | [Film Scene Analysis](skills/film-scene-analysis/SKILL.md) | Shot segmentation, timecode verification, shot logs and narration-to-picture mapping |
 | [Documentary Narration](skills/documentary-narration/SKILL.md) | Narration structure, factual checks, recording and audio asset management |
-| [Documentary Subtitle Editor](skills/documentary-subtitle-editor/SKILL.md) | Subtitle preparation, bilingual layout, timing and subtitle QA |
+| [Documentary Subtitle Editor](skills/documentary-subtitle-editor/SKILL.md) | Subtitle preparation, bilingual layout, timing and subtitle QA |\n| [Russian Subtitle Revision](skills/russian-subtitle-revision/SKILL.md) | Russian source verification/transcription and literary-faithful Chinese translation |
 | [Video Editing](skills/video-editing/SKILL.md) | Media inspection, editing workflow, rendering and final QA |
 | [Film Project Manager](skills/film-project-manager/SKILL.md) | Project isolation, task tracking, approvals, assets and version control |
 
@@ -54,7 +54,7 @@ For a task that needs a Skill:
 Suggested combined workflows:
 - **Film analysis/editing:** Film Project Manager → Film Scene Analysis → Documentary Narration → Documentary Subtitle Editor → Video Editing.
 - **Film research:** Film Project Manager → Film Research → Documentary Narration (only if a narration script is required).
-- **Subtitle-only work:** Documentary Subtitle Editor, with Film Scene Analysis when source timing must be checked.
+- **Subtitle-only work:** Russian Subtitle Revision → Documentary Subtitle Editor, with Film Scene Analysis when source timing must be checked.\n- **The Killers subtitle pilot:** follow [SUBTITLE_REVISION_PLAN](projects/the-killers/SUBTITLE_REVISION_PLAN.md).
 
 ## Project separation
 

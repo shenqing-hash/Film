@@ -132,3 +132,15 @@ processing.
     rewriting source dialogue.
 -   A final subtitle pass must be checked against the actual video and
     audio, not only against text.
+
+
+## Russian source and Chinese translation policy
+
+For Russian-language dialogue, follow the dedicated [Russian Subtitle Revision Skill](../russian-subtitle-revision/SKILL.md) and the project-specific [The Killers Subtitle Revision Plan](../../projects/the-killers/SUBTITLE_REVISION_PLAN.md).
+
+- Use a verified official Russian subtitle matching the exact cut as the primary source.
+- If no suitable official Russian subtitle exists, transcribe the Russian audio, then proofread every cue against the film before translating.
+- Treat unofficial Russian and Chinese fan subtitles as comparison material only.
+- Translate from corrected Russian in two passes: semantic draft, then restrained literary-faithful Chinese revision.
+- Preserve ambiguity, repetitions and tone; do not add philosophical interpretation or ornate wording not supported by the source.
+- Keep Chinese above Russian in the bilingual dialogue cue. Keep documentary narration in a separate track.

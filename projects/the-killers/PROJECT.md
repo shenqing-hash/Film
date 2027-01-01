@@ -30,7 +30,7 @@ A previous upload mentioned in chat history does not establish that the file is 
 
 - Low-resolution analysis copy of the film.
 - High-resolution master of the same cut for final assembly.
-- Original film subtitle file, if available.
+- Verified official Russian subtitle file matching the exact cut, if available; otherwise Russian audio for transcription. Existing fan subtitles are reference material only.
 - Approved documentary narration text.
 - Narration audio (WAV/MP3), when recorded.
 - Any approved title cards, credits or graphic assets.
@@ -42,7 +42,7 @@ A previous upload mentioned in chat history does not establish that the file is 
 - Never estimate or invent timecodes. Verify them against the actual media.
 - Set freeze-frame duration from the measured narration audio segment, with deliberate handles/transitions where needed.
 - Maintain separate tracks/files for original film dialogue and documentary narration.
-- Prepare Chinese/Russian bilingual subtitles where required.
+- Prepare Chinese/Russian bilingual subtitles where required, following the [subtitle revision plan](SUBTITLE_REVISION_PLAN.md).
 - Subtitle appearance: white text, black outline, bottom-centred.
 - Verify font coverage for both Chinese characters and Cyrillic.
 - Preserve original dialogue meaning; flag uncertain transcription or translation rather than guessing.

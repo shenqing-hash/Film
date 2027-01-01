@@ -80,4 +80,9 @@ The `the-killers` folder is for the 1956 film *The Killers* (Убийцы). It i
 6. **QA:** check sync, subtitle coverage, spelling, font coverage, audio peaks, black frames and export integrity.
 7. **Delivery:** provide final media, editable project assets and a concise change log where feasible.
 
+
+## Local subtitle utilities
+
+- [SRT translation batcher](tools/README_SUBTITLE_BATCHER.md): split Russian SRT into context-aware ChatGPT batches, then validate and merge translated SRT locally. The utility uses Python's standard library only and does not call an API.
+
 See [CHANGELOG](changelog/CHANGELOG.md) for repository updates.
